@@ -27,7 +27,7 @@ void onAdTrackingAuthorizationResponse ( int response){
     }else if(response == 2) {
         CCLOG("IDFA  수집 거부 ");
     }else if(response == 0) {
-        CCLOG("IDFA  수집 미결정 ");
+        CCLOG("IDFA  수집 결정 전 ");
     }else if(response == 1) {
         CCLOG("IDFA  수집 제한 ");
     }else if(response == 4) {
