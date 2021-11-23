@@ -1,7 +1,7 @@
 PlayStore 앱 타겟팅 연령에 따른 추가 설정.
 
-구글 PlayStroe의 정책으로 앱의 타겟층에 따라 사용할 수 있는 광고 네트워크가 제한됩니다.
-(*Networks approved by Google for targeting children : https://support.google.com/googleplay/android-developer/answer/9283445?hl=ko)
+구글 PlayStroe의 정책으로 앱의 타겟층에 따라 사용할 수 있는 광고 네트워크가 제한됩니다.<br>
+(*[구글에서 어린이 타겟시 사용을 공인한 네트워크](https://support.google.com/googleplay/android-developer/answer/9283445?hl=ko))<br>
 이를 준수하지 않고 아동을 타겟팅하는 앱에서 공인되지 않은 네트워크 포함시 PlayStore에서 앱 심사가 반려될 수 있습니다.
 
 정책에 따르면 분류가 크게 전체 이용가, 13세 이상 이용가, 13세 미만 이용가 3가지로 나뉩니다.
