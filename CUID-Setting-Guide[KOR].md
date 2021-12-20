@@ -22,7 +22,7 @@ setCUID는 각 광고 타입별 Class에서 제공됩니다. 자세한 것은 [R
 - 예시
 
 ```cpp
-  RewardInterface* ri = new RewardInterface(reward);
+  RewardInterface* ri = new RewardInterface("YOUR ZONE ID");
 
   unsigned char digest[SHA256_DIGEST_LENGTH];
   char string[] = "CUIDTEXT";
