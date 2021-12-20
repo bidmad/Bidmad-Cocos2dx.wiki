@@ -36,4 +36,6 @@ setCUID is provided in each ad type class. For details, check [Reference](https:
   }
 
   ri->setCUID(mdString);
+
+  ri->load();
 ```
