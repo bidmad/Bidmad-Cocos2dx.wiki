@@ -22,7 +22,7 @@ setCUID is provided in each ad type class. For details, check [Reference](https:
 - Example
 
 ```cpp
-  RewardInterface* ri = new RewardInterface(reward);
+  RewardInterface* ri = new RewardInterface("YOUR ZONE ID");
 
   unsigned char digest[SHA256_DIGEST_LENGTH];
   char string[] = "CUIDTEXT";
