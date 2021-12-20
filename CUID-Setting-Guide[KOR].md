@@ -36,4 +36,6 @@ setCUID는 각 광고 타입별 Class에서 제공됩니다. 자세한 것은 [R
   }
 
   ri->setCUID(mdString);
+
+  ri->load();
 ```
